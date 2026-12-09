@@ -24,6 +24,30 @@
           "value": "这两条猜想刻画平方距离矩阵奇异时式 (3.6) 所定义矩阵的全部正特征值及其重数，并确定正、零、负特征值的数目。"
         }
       },
+      "review": {
+        "boundary_cases": "The formula for distinct parts allows an empty double omission with product one. The singular criterion in Theorem 2.6(i) forces both a nonsingleton part and at least two singleton parts when t is at least two. Thus N-t, h-1 and N-s-1 agree with their ordinary count meanings.",
+        "correspondence": {
+          "conclusion": "For the same symmetric L, the full positive multiset has N-t copies of 1/4 and h-1 copies of 1, and the sign counts in positive, zero, negative order are N-s-1, one and s.",
+          "correspondence": "Both source conclusions are conjuncts under the same universal binders. Characteristic roots keep algebraic multiplicity, and indices of the real Hermitian eigenvalue list give the inertia. The target states the affirmative conjecture.",
+          "definitions": "The dependent vertex type models each indexed part, and the three entries of delta come from (2.1). The full and omitted part lists in (3.1)–(3.3) give phi, psi and theta. Lemma 3.1(d) and Appendix A confirm the inner omission of the summation index in psi.",
+          "hypotheses": "Every natural t at least two and every positive integer part-size function are admitted. The zero determinant is the conjecture premise. The nonzero sum of all cofactors is the defining condition of (3.6) and ensures a nonzero denominator by Theorem 2.4.",
+          "reviewer": "site-review-TVj8UPWca9AsrYFSvxUuAQC42b8baKuKO833dLAe0Hw",
+          "scope": "The two claims occupy clauses (i) and (ii) of the single final conjecture. Section 1 previews it. Theorems 4.1 and 4.4, Proposition 4.2 and Corollary 4.5 delimit the paper’s rank, lower-bound and nonsingular results.",
+          "source_statement": "Section 4 of arXiv:2311.01069v2 ends on p. 13 with one conjecture having clauses (i) and (ii). Both concern the matrix of equation (3.6) on p. 6 when the squared-distance matrix is singular."
+        },
+        "dependencies": "Equations (2.1) and (3.1)–(3.3) and Theorem 2.4 identify the definitions and denominator. Theorem 4.1 supplies the simple zero eigenvalue, and Proposition 4.2 supplies multiplicity lower bounds. The target is self-contained in Mathlib, and the solution cites the fixed complete TrureTuring result.",
+        "domains": "Fin t reindexes the part labels, and a vertex consists of a part and a member of its Fin (n i). Every part is nonempty, with arbitrary ordering and repeated sizes allowed. All matrix entries and spectra use real scalars.",
+        "evidence": {
+          "audit_sha256": "f5dc58546b2ebf5ea8a7030fed4b93c741a33260ff00b8ca6ba7d767538853bb",
+          "owner_pull_request": 1,
+          "proposal_sha256": "eed4624392080b4d10f61d5b91f181554522a4af768cd656e94c094be6619aca"
+        },
+        "nonvacuity": "Part sizes (2, 1, 1) give t=3, N=4, s=1 and h=2. Theorem 2.6(i) gives singularity from h-1=2/(3·2-4)=1. Theorem 2.4 gives Psi=-2 and cofactor sum (-4)·(-2)=8.",
+        "preparer": "site-publication-58865a24ddd6eb2ccaf63fab6d2ef371d9b15af1",
+        "reviewer": "site-review-TVj8UPWca9AsrYFSvxUuAQC42b8baKuKO833dLAe0Hw",
+        "source_sha256": "742ee65639c8ad4c60cabb0ffdd3e9245b56d1a3f44eddadc570f754b07fe045",
+        "target_digest": "dff297aef91696228f3515a047799d405cca25cbf21b30eb25538953f5604a12"
+      },
       "source": {
         "authors": [
           "Joyentanuj Das",
@@ -35,7 +59,7 @@
         "revision": "58865a24ddd6eb2ccaf63fab6d2ef371d9b15af1",
         "sha256": "742ee65639c8ad4c60cabb0ffdd3e9245b56d1a3f44eddadc570f754b07fe045"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "dff297aef91696228f3515a047799d405cca25cbf21b30eb25538953f5604a12"
     }
   }
