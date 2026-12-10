@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Reordering parts and repeating sizes preserve the domain. In the singular case Theorem 2.6(i) ensures h is at least two, and positive integral sizes ensure N is at least t, so the natural-number multiplicities have their intended values.",
+      "clause": "positive-spectrum",
+      "conclusion": "Filtering the real characteristic-root multiset by strict positivity and equating it to the two replicated values expresses exact algebraic multiplicities and exhausts the positive spectrum.",
+      "definitions": "The diagonal, same-part off-diagonal and different-part arms of sourceL match (3.6), with omitted indices erased from the part set. N, t and h count the vertices, parts and singleton parts.",
+      "dependencies": "Theorem 2.4 ensures the full-list Psi denominator is nonzero, while Proposition 4.2 supplies only the lower bounds on the two multiplicities in the singular domain. The exact multiset is the obligation in clause (i).",
+      "hypotheses": "The same delta has determinant zero. The sum over adjugate entries gives the sum of all cofactors, and its nonzero condition is the domain of the source definition of L.",
+      "nonvacuity": "The sizes (2, 1, 1) give h-1=1=2/(3·2-4), and the cofactor sum is 8 by Theorem 2.4. Both premises therefore hold for an actual complete multipartite graph.",
+      "quantifiers": "The two universal binders cover every natural t at least two and every function from Fin t to positive natural part sizes, which enumerates the paper’s complete multipartite graphs.",
+      "scope_and_credit": "This is clause (i) of Das and Mohanty’s p. 13 conjecture. The paper’s nonsingular multiplicity result is Corollary 4.5. The complete singular multiset equality is included in the separately credited TrureTuring result.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Since N is at least t=s+h and singularity forces h at least two, the expression N-s-1 is nonnegative. The three stated counts add to the full vertex count, including the unique zero.",
+      "clause": "inertia",
+      "conclusion": "The final three conjuncts express N-s-1 strictly positive eigenvalues, one zero eigenvalue, and s strictly negative eigenvalues, in the order of the paper’s inertia convention.",
+      "definitions": "The Hermitian witness for the real equation-(3.6) matrix permits the eigenvalue list indexed by vertices. The filters count signs with multiplicity, and s counts exactly the parts of size at least two.",
+      "dependencies": "Theorem 4.1 already supplies rank N-1 and hence one zero for this real symmetric matrix. Theorem 4.4 treats nonsingular delta. Clause (ii) fixes the remaining sign counts in the singular case.",
+      "hypotheses": "As in clause (i), the determinant of delta vanishes, and the cofactor sum is nonzero as required for (3.6). The Hermitian witness occurs in the conclusion for the defined matrix.",
+      "nonvacuity": "The sizes (2, 1, 1) yield a zero determinant and cofactor sum 8 by Theorems 2.6(i) and 2.4, respectively. This tests the domain of the inertia claim with four vertices.",
+      "quantifiers": "The inertia is asserted for the same universally quantified t and part-size function as the positive multiset equality, with the same Hermitian witness for sourceL.",
+      "scope_and_credit": "This is clause (ii) of the conjecture by Das and Mohanty on p. 13. Their Theorem 4.1 supplies the rank part, with the complete conjunction covered by the fixed TrureTuring theorem.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "eed4624392080b4d10f61d5b91f181554522a4af768cd656e94c094be6619aca",
+  "repository": "lean4human/L4H-20261209-231213-321D-DasMohantySingularSquaredDistanceLaplacian",
+  "reviewer_operation": "site-review-TVj8UPWca9AsrYFSvxUuAQC42b8baKuKO833dLAe0Hw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The closing paragraph of Section 4 contains precisely two proposed conclusions under one singularity premise and a reference to (3.6). The frozen README restates both in full, and Target binds the complete multipartite data and the defining cofactor condition once, before asserting both about one real Hermitian matrix. The paper’s rank theorem, positive multiplicity lower bounds, and nonsingular results account for the nearby established claims. The Appendix proves Lemma 3.1 and adds no independent open question.",
+  "source_digest": "742ee65639c8ad4c60cabb0ffdd3e9245b56d1a3f44eddadc570f754b07fe045",
+  "target_id": "proposition"
+}
